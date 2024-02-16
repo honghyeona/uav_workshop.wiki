@@ -39,3 +39,6 @@ aircraft are operating.
 • Drones may not be flown near Seoul Plaza, military installations, power
 plants, or areas of facilities related to national security such as the Blue
 House. Most of Seoul is designated as prohibited airspace.
+
+picture<br>
+![image](https://github.com/honghyeona/uav_workshop/assets/127824377/47398298-8cdc-4eb6-aed7-2a60b364a68f)
